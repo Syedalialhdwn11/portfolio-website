@@ -88,9 +88,6 @@ a:hover {
     letter-spacing: -0.2px;
 }
 
-.inline-connect {
-    white-space: nowrap; /* forces everything onto one line */
-}
 
 /* ----- HERO SECTION ----- */
 .hero-wrapper {
